@@ -1,0 +1,129 @@
+/* ===== NOVO VISUAL ADMIN LUMAKÊ ===== */
+
+#admin-container-completo {
+    background: #121212 !important;
+    border: 1px solid #232323 !important;
+    border-radius: 24px !important;
+    padding: 20px !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.35) !important;
+}
+
+#admin-container-completo::before {
+    display: none !important;
+}
+
+#admin-container-completo > div:first-child {
+    color: #ffffff !important;
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    text-align: left !important;
+    letter-spacing: 1px !important;
+    margin-bottom: 20px !important;
+    background: none !important;
+}
+
+#admin-container-completo > div:first-child::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 4px;
+    background: #8b5cf6;
+    border-radius: 999px;
+    margin-top: 10px;
+}/* ===== BOTÕES PRINCIPAIS ===== */
+
+#admin-container-completo button {
+    background: #1a1a1a !important;
+    border: 1px solid #2d2d2d !important;
+    border-radius: 18px !important;
+    padding: 18px !important;
+    margin-bottom: 12px !important;
+
+    color: #ffffff !important;
+
+    display: flex !important;
+    align-items: center !important;
+
+    font-size: 15px !important;
+    font-weight: 600 !important;
+
+    transition: all .25s ease !important;
+    box-shadow: none !important;
+}
+
+#admin-container-completo button:hover {
+    transform: translateY(-2px);
+    border-color: #8b5cf6 !important;
+    background: #202020 !important;
+}
+
+#admin-container-completo button::before {
+    display: none !important;
+}/* ===== CORES SUAVES ===== */
+
+#admin-container-completo button:first-of-type {
+    color: #c4b5fd !important;
+}
+
+#admin-container-completo button:nth-of-type(2) {
+    color: #fb7185 !important;
+}
+
+#admin-container-completo button:nth-of-type(3) {
+    color: #c4b5fd !important;
+}
+
+#admin-container-completo button:nth-of-type(4) {
+    color: #fb7185 !important;
+}
+
+#admin-container-completo button:nth-of-type(5) {
+    color: #fbbf24 !important;
+}/* ===== CONFIGURAÇÃO DE SOM ===== */
+
+#admin-container-completo > div:last-child {
+    background: #171717 !important;
+    border: 1px solid #2d2d2d !important;
+    border-radius: 20px !important;
+    padding: 18px !important;
+    margin-top: 18px !important;
+}
+
+#admin-container-completo > div:last-child > div:first-child {
+    color: #b794f6 !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+    margin-bottom: 16px !important;
+}
+
+#admin-container-completo > div:last-child button {
+    background: #202020 !important;
+    border: 1px solid #303030 !important;
+    justify-content: flex-start !important;
+}
+
+#admin-container-completo > div:last-child button:hover {
+    background: #252525 !important;
+}/* ===== BADGES ===== */
+
+.badge-notificacao,
+#badge-notificacao,
+#badge-reservas-notificacao {
+    background: #ef4444 !important;
+    box-shadow: none !important;
+}
+
+@media (max-width:480px){
+
+    #admin-container-completo {
+        padding:16px !important;
+    }
+
+    #admin-container-completo button{
+        padding:16px !important;
+        font-size:14px !important;
+    }
+
+}
